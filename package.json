@@ -1,0 +1,50 @@
+{
+  "name": "dsh-balance-pulse",
+  "version": "1.0.0",
+  "type": "module",
+  "description": "Real-time DeepSeek API balance dock for DeepSeek Harness. Auto-opens on launch and refreshes every 15 seconds.",
+  "keywords": [
+    "deepseek",
+    "deepseek-harness",
+    "dsh",
+    "dsh-plugin",
+    "api-balance",
+    "balance-widget"
+  ],
+  "homepage": "https://github.com/wanluxiaowu/dsh-balance-pulse#readme",
+  "bugs": {
+    "url": "https://github.com/wanluxiaowu/dsh-balance-pulse/issues"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/wanluxiaowu/dsh-balance-pulse.git"
+  },
+  "author": "wanluxiaowu (https://github.com/wanluxiaowu)",
+  "exports": {
+    ".": "./index.js",
+    "./client": "./client.js",
+    "./locale/*.json": "./locale/*.json",
+    "./icon": "./icon.svg"
+  },
+  "files": [
+    "index.js",
+    "client.js",
+    "cordis.patch.yml",
+    "locale/*.json",
+    "icon.svg",
+    "README.md"
+  ],
+  "dsh": {
+    "bundle": {
+      "patch": "./cordis.patch.yml"
+    },
+    "client": {
+      "platform": "web",
+      "immediately": true,
+      "inject": [
+        "@deepseek-ai/dsh-client-ui-conversation",
+        "@deepseek-ai/dsh-client-ui-settings-account"
+      ]
+    }
+  }
+}

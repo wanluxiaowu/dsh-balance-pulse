@@ -1,0 +1,3 @@
+- insert:
+    - id: balance-pulse
+      name: 'dsh-balance-pulse'

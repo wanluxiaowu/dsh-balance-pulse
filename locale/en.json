@@ -1,0 +1,6 @@
+{
+  "meta": {
+    "title": "API balance dock",
+    "description": "Appears automatically below the message composer when DeepSeek Harness opens. Shows the signed-in account's total, topped-up and granted API balances, refreshes every 15 seconds, supports manual refresh and never covers chat content."
+  }
+}
